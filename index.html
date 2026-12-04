@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SchemeSathi AI — Government Scheme Guidance</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brandmark">✦</span><span>SchemeSathi <b>AI</b><small>Government Scheme Guidance</small></span></a>
+  <nav><a href="#discover">Discover schemes</a><a href="#how">How it works</a><a href="#about">About</a></nav>
+  <div class="header-actions"><select id="language" aria-label="Language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="gu">ગુજરાતી</option></select><button class="btn btn-outline" id="profileBtn">Start finding schemes ↗</button></div>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-copy"><div class="eyebrow"><span class="dot"></span> PUBLIC WELFARE • AI-ASSISTED DISCOVERY</div>
+  <h1>Support is out there.<br><em>Let’s find yours.</em></h1>
+  <p>Discover government schemes that may fit your needs. Get clear explanations, document checklists, and a direct path to official sources.</p>
+  <div class="hero-buttons"><button class="btn btn-primary" id="heroStart">Find schemes for me <span>→</span></button><a class="btn btn-light" href="#discover">Explore scheme categories</a></div>
+  <div class="trustline"><span>✓ Simple guidance</span><span>✓ Privacy-conscious</span><span>✓ Official source links</span></div>
+ </div>
+ <div class="hero-art"><div class="sun"></div><div class="art-card card-main"><div class="mini-label">YOUR NEXT STEP</div><div class="art-title">A little guidance<br>can go a long way.</div><div class="progress"><i></i></div><div class="art-footer"><span>Scheme discovery</span><span>01 / 04</span></div></div><div class="floating f1">🎓 <span>Education support</span></div><div class="floating f2">🌱 <span>Livelihood schemes</span></div><div class="floating f3">🤝 <span>Benefits made clearer</span></div></div>
+</section>
+<section class="stats"><div><strong>Central + State</strong><span>Scheme discovery</span></div><div><strong>Plain language</strong><span>Clear explanations</span></div><div><strong>Step-by-step</strong><span>Guided experience</span></div><div><strong>Official links</strong><span>Verify before applying</span></div></section>
+<section class="section" id="discover"><div class="section-head"><div><div class="eyebrow">EXPLORE SUPPORT</div><h2>What are you looking for?</h2><p>Choose a category to explore relevant types of support.</p></div><button class="text-btn" id="viewAll">View all categories →</button></div>
+<div class="categories" id="categories">
+<button class="category active" data-cat="All"><span class="cat-icon violet">✦</span><b>All schemes</b><small>Explore everything</small></button>
+<button class="category" data-cat="Women"><span class="cat-icon coral">♀</span><b>Women</b><small>Empowerment & livelihood</small></button>
+<button class="category" data-cat="Education"><span class="cat-icon blue">🎓</span><b>Education</b><small>Scholarships & learning</small></button>
+<button class="category" data-cat="Employment"><span class="cat-icon green">↗</span><b>Employment</b><small>Skills & career support</small></button>
+<button class="category" data-cat="Pension"><span class="cat-icon gold">♡</span><b>Pension & care</b><small>Senior & disability support</small></button>
+<button class="category" data-cat="Livelihood"><span class="cat-icon teal">🌱</span><b>Livelihood</b><small>Household & rural support</small></button>
+</div>
+<div class="search-row"><div class="searchbox">⌕ <input id="search" placeholder="Search schemes, benefits, or keywords…"></div><span id="resultCount">Showing 4 featured guides</span></div>
+<div class="scheme-grid" id="schemeGrid"></div>
+<div class="disclaimer">These are illustrative starter cards for the prototype, not a verified or complete scheme catalogue. Eligibility and details may change. Always confirm requirements on official government portals.</div>
+</section>
+<section class="guide-section" id="how"><div class="guide-text"><div class="eyebrow">YOUR JOURNEY</div><h2>Less searching.<br><em>More understanding.</em></h2><p>SchemeSathi AI helps turn complex scheme information into practical next steps—without making official eligibility decisions.</p><button class="btn btn-primary" id="guideStart">Start guided discovery →</button></div><div class="steps"><div class="step"><span>01</span><div><b>Tell us a little about you</b><p>Answer a few optional questions such as state, age range, education and occupation.</p></div></div><div class="step"><span>02</span><div><b>See potentially relevant schemes</b><p>Review preliminary matches and why a scheme might be worth exploring.</p></div></div><div class="step"><span>03</span><div><b>Prepare your next steps</b><p>See document checklists and open official sources to verify and apply.</p></div></div></div></section>
+<section class="assistant-section"><div class="assistant-intro"><div class="eyebrow">SCHEMESATHI ASSISTANT</div><h2>Questions are welcome.</h2><p>Try asking about scholarships, livelihood support, or what documents you may need.</p><div class="suggestions"><button data-prompt="I am a student. What kinds of schemes should I explore?">🎓 I’m a student</button><button data-prompt="I am a woman interested in livelihood support. Where should I start?">♀ Women’s livelihood</button><button data-prompt="What documents should I prepare for a scheme application?">📄 Document checklist</button></div></div>
+<div class="chatbox"><div class="chat-head"><div class="avatar">✦</div><div><b>SchemeSathi AI</b><small><span class="dot"></span> Guidance assistant · Demo</small></div><span class="chat-badge">PRELIMINARY</span></div><div class="chat-messages" id="messages"><div class="message bot">Namaste! 👋 I can help you explore government scheme categories and understand what to check. What kind of support are you looking for?</div></div><form id="chatForm" class="chat-input"><input id="chatInput" placeholder="Ask SchemeSathi a question…" autocomplete="off"><button class="send" aria-label="Send">➤</button></form><div class="chat-note">Demo assistant responses are general guidance. Verify scheme details with official sources.</div></div></section>
+<section class="cta" id="about"><div><div class="eyebrow">A PLATFORM FOR ACCESS</div><h2>Information should be<br>easy to understand.</h2><p>Designed with women and underserved communities in mind.</p></div><button class="btn btn-primary" id="ctaStart">Find my schemes ↗</button></section>
+</main>
+<footer><div class="brand"><span class="brandmark">✦</span><span>SchemeSathi <b>AI</b><small>Guidance for a more informed tomorrow.</small></span></div><div class="footer-links"><a target="_blank" href="https://www.myscheme.gov.in/">myScheme ↗</a><a target="_blank" href="https://www.india.gov.in/my-government/schemes">National Portal of India ↗</a><a target="_blank" href="https://www.csc.gov.in/">Common Services Centres ↗</a></div><small>© 2026 SchemeSathi AI · Prototype concept</small></footer>
+<div class="modal-backdrop" id="modal"><div class="modal"><button class="close" id="closeModal">×</button><div class="eyebrow">GUIDED DISCOVERY</div><h2>Let’s find what may fit.</h2><p class="modal-desc">Share only what you’re comfortable with. No Aadhaar, bank details, or sensitive identifiers are requested.</p><form id="profileForm"><label>Which state are you exploring schemes for?<select id="state"><option>Gujarat</option><option>Any state / Central schemes</option><option>Other state</option></select></label><label>Age range<select id="age"><option value="">Prefer not to say</option><option>Under 18</option><option>18–25</option><option>26–40</option><option>41–59</option><option>60+</option></select></label><label>What best describes your current need?<select id="need"><option>Education / scholarship</option><option>Women’s support</option><option>Employment / skill development</option><option>Livelihood / financial assistance</option><option>Pension / senior or disability support</option><option>General welfare</option></select></label><label>Occupation / situation<select id="occupation"><option>Student</option><option>Employed</option><option>Self-employed</option><option>Homemaker</option><option>Farmer / rural household</option><option>Senior citizen</option><option>Other / prefer not to say</option></select></label><button class="btn btn-primary full" type="submit">Show discovery suggestions →</button></form><div id="profileResult"></div></div></div>
+<script src="app.js"></script>
+</body></html>
